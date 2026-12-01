@@ -1,5 +1,12 @@
 # Changelog
 
+v2.4.0
+------
+
+- Feat: Alma logos and plan badges use the new Alma brand at checkout
+- Fix: the plugin works again when installed with Composer (Alma PHP client limited to v1 and v2)
+- Fix: the checkout no longer breaks when the Alma gateway is not configured or offers a single plan
+
 v2.3.0
 ------
 
